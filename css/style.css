@@ -1,0 +1,391 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.container{
+    padding-inline: 100px;
+}
+/* --------------------------------- */
+/* start hero_section */
+#hero_section{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+#hero_section .over_lay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+#hero_section .container{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+    /* position: relative; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#hero_section .logo{
+    display: inline-block;
+    width: 17%;
+
+}
+#hero_section .logo img{
+    width: 100%;
+}
+#hero_section .container .navBar ul{
+    display: flex;
+    gap: 25px;
+}
+#hero_section .container .navBar ul a{
+    color: white;
+    font-size: 20px;
+}
+#hero_section .parent{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 100px);
+    padding-top: 200px;
+}
+#hero_section .parent .caption{
+    text-align: center;
+    font-size: 30px;
+    color: white;
+}
+#hero_section .parent .caption .caption_content{
+    padding: 10px;
+}
+#hero_section .parent .caption button{
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 20px;
+}
+#hero_section .btn_1{
+    background-color: #8e7754;
+    color: white;
+    transition: all 1s;
+}
+#hero_section .btn_2{
+    background-color: rgba(0, 0, 0, 0.0);
+    color: white;
+    transition: all 1s;
+}
+ #hero_section .btn_1:hover{
+    background-color: white;
+    color: black; 
+    font-size: 20px;
+ }
+ #hero_section .btn_2:hover{
+    background-color: white;
+    color: black;
+    font-size: 20px;
+ }
+ .loader {
+    display: block;
+    margin: 30px auto 0;
+  --color-1: #fff;
+  --size: 1px;
+
+  width: calc(48 * var(--size));
+  height: calc(78 * var(--size));
+  /* box-sizing: border-box; */
+  border: calc(2 * var(--size)) solid var(--color-1);
+  position: relative;
+  border-radius: 50% 50% 50% 50% / 25% 25% 25% 25%;
+}
+
+.loader::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, 50%);
+  width: calc(10 * var(--size));
+  height: calc(10 * var(--size));
+  background: var(--color-1);
+  border-radius: 50%;
+  animation: fadeDown 1s ease-out infinite;
+}
+
+@keyframes fadeDown {
+  0% {
+    top: 0%;
+    opacity: 1;
+  }
+  100% {
+    top: 60%;
+    opacity: 0;
+  }
+}
+
+/* end hero_section */
+
+/* ------------------------------------------------- */
+
+/* start Who we are? */
+#Who_we_are .container{
+    padding-top: 100px;
+    padding-block: 80px;
+    overflow: hidden;
+    display: flex;
+    /* gap: 10px; */
+    align-items: flex-start;
+    justify-content: space-between;
+}
+#Who_we_are .wwa_image {
+    width: 50%;
+    flex: 0 0 45%; 
+} 
+#Who_we_are .wwa_image img{
+    width: 100%;
+    height: auto;
+}
+#Who_we_are .wwa_caption{
+    flex: 0 0 50%;
+    padding: 100px 0;
+}
+#Who_we_are .wwa_caption p{
+    color: #686868;
+}
+#Who_we_are .wwa_caption .fa-ul{
+    margin-top: 25px;
+    margin-left: 0;
+    padding-left: 0;
+}
+#Who_we_are .wwa_caption .fa-ul > li{
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #686868;
+    font-size: 15px;
+}
+#Who_we_are .wwa_caption .fa-ul .fa-li{
+    width: 40px;
+    height: 40px;
+    border: 1px solid #e2e2e2;
+    border-radius: 50%;
+    background-color: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: static;
+    flex-shrink: 0;
+    color: #8e7754;
+    font-size: 20px;
+}
+
+/* end Who we are? */
+
+/* ------------------------------------------- */
+
+/* start Our Location */
+
+#our_location .container{
+    padding-block: 80px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: #f8f8f8;
+}
+#our_location .ol_image {
+    width: 50%;
+    flex: 0 0 45%; 
+} 
+#our_location .ol_image img{
+    width: 100%;
+    height: auto;
+}
+#our_location .ol_caption{
+    flex: 0 0 50%;
+    padding: 100px 0;
+}
+#our_location .ol_caption p{
+    color: #686868;
+}
+
+/* end Our Location */
+
+/* start Our Baking */
+
+#our_baking .container .header_our_baking{
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 60px;
+}
+#our_baking .container .header_our_baking h2{
+    margin: 20px;
+}
+#our_baking .container .header_our_baking p{
+    color: #686868;
+}
+#our_baking .container .parent{
+
+    display: flex;
+    gap: 30px;
+}
+#our_baking .container .parent img{
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+#our_baking .container .parent .chiled{
+    text-align: center;
+    margin-bottom: 30px;
+}
+#our_baking .container .parent .chiled p{
+    margin-top: 20px;
+    color: #686868;
+}
+/* end Our Baking */
+
+/* start contact_information */
+
+#contact_information .container{
+    padding-block: 80px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: #f8f8f8;
+    gap: 30px;
+    
+}
+#contact_information .ci_caption{
+    flex: 0 0 50%;
+    padding: 100px 0;
+}
+#contact_information .ci_caption p{
+    color: #686868;
+}
+#contact_information .ci_caption .fa-ul{
+    margin-top: 25px;
+    margin-left: 0;
+    padding-left: 0;
+}
+#contact_information .ci_caption .fa-ul > li{
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #686868;
+    font-size: 15px;
+}
+#contact_information .ci_caption .fa-ul .fa-li{
+    width: 40px;
+    height: 40px;
+    border: 1px solid #e2e2e2;
+    border-radius: 50%;
+    /* background-color: #fafafa; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: static;
+    flex-shrink: 0;
+    background-color: #8e7754;
+    color: white;
+    font-size: 20px;
+}
+#contact_information .container .ci_caption{
+    flex: 0 0 45%;
+} 
+#contact_information .container .ci_map{
+    flex: 0 0 48%;
+    margin-top: 100px;
+}
+#contact_information .container .ci_map iframe{
+    width: 100%;
+    height: 350;
+    display: block;
+}
+/* end contact_information */
+
+/* start footer */
+#footer .container .footer_1{
+    display: flex;
+    background-color: #403d38;
+    padding: 50px 100px;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: white;
+}
+#footer .container{
+    padding-inline: 0px;
+}
+#footer .container .sub_footer_1{
+    width: 22%;
+}
+
+#footer .container .sub_footer_1 p{
+    font-size: 15px;
+    color: #a09d96;
+}
+#footer .container .sub_footer_1 h4{
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+ #footer .container .sub_footer_1 ul li{
+    font-size: 15px;
+    color: #a09d96;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 25px;
+ }
+ footer .container .contact_list ul li{
+    /* width: 16px; */
+    color: #a09d96;
+ }
+#footer .container .footer_2{
+    background-color: #353330;
+    padding: 40px 0;
+    text-align: center;
+} 
+#footer .container .footer_2 .image_footer img{
+    margin-bottom: 15px;
+}
+#footer .container .footer_2 p{
+    color: #a09d96;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+#footer .container .footer_2 .icon_footer ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+#footer .container .footer_2 .icon_footer ul li a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: #403d38;
+    color: #a09d96;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+#footer .container .footer_2 .icon_footer ul li a:hover{
+    background-color: #0275d8;
+    color: #fff;
+}
+/* end footer */
+
